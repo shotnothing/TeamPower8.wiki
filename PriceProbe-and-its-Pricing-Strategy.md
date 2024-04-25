@@ -1,4 +1,4 @@
-PriceProbe is a platform that provides data-driven pricing optimization solutions. The key features of PriceProbe include **Product Directory**, **Price Optimization Model**, and **Alert System**. Our team produced a short video presentation of PriceProbe [here](https://youtu.be/Tv3ClKGfG24)
+PriceProbe is a platform that provides data-driven pricing optimization solutions. The key features of PriceProbe include **Product Directory**, **Price Optimization Model**, and **Alert System**. Our team produced a short video presentation of PriceProbe [here](https://youtu.be/Tv3ClKGfG24).
 
 ## Product Directory
 **Product Directory** serves as a centralized repository containing comprehensive information about both user and competitor products, allowing for easy navigation to view competitor offerings for detailed comparative analysis.
