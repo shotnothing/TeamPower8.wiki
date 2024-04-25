@@ -47,11 +47,8 @@ Dynamic Rendering: Product details, including image, name, and description, are 
 CSS Styling: CSS styles are applied to create an attractive and user-friendly carousel layout. The use of background images for each slider item enhances visual appeal.
 
 # Miscellaneous 
-## Sign In / Out 
-Sign in and sign out is done using google authentication. Only authorised google accounts listed by admin in google developer console will be allowed access.
+Sign In / Out - Sign in and sign out is done using google authentication. Only authorised google accounts listed by admin in google developer console will be allowed access.
 
-## Navigation Bar 
-Bar with buttons to navigate to different pages as well as to sign out.
+Navigation Bar - Bar with buttons to navigate to different pages as well as to sign out.
 
-## Error Page 
-Prompts users to proceed back to the home page should they try to access an unknown page. 
+Error Page - Prompts users to proceed back to the home page should they try to access an unknown page. 
