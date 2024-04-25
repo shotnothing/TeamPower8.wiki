@@ -1,4 +1,4 @@
-Before starting, have you ran this function? 
+Before starting, have you ran this in your terminal? 
 ```sh
 cd ./analytics/
 mkdir export
