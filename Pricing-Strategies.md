@@ -24,4 +24,4 @@ There are several pricing strategies that companies especially those in tourism 
 
 [Value-based pricing](https://www.investopedia.com/terms/v/valuebasedpricing.asp) is the process of selecting the price of a product or service based on the perceived value of the product or service by consumers. Unlike cost-plus pricing which focuses on the profit margin, the perceived value reflects the worth of the product or service that consumers are willing to pay. Companies can based on the perceived value of their products to position themselves as either a high-end product or as a more affordable product. By providing a more unique experience with a high-quality product, companies can price these products on a higher end to differentiate themselves from their competitors.
 
-Amongst these strategies, PriceProbe (Include link to priceprobe pricing strategy - wiki page) has opted for a combination of competitive-based and value-based pricing.
+Amongst these strategies, [PriceProbe](https://github.com/shotnothing/TeamPower8/wiki/PriceProbe-and-its-Pricing-Strategy) has opted for a combination of competitive-based and value-based pricing.
