@@ -1,4 +1,4 @@
-Welcome to the TeamPower8 wiki!
+**Welcome to the TeamPower8 wiki!🔥🔥🔥**
 
 <p><img src="https://github.com/shotnothing/TeamPower8/blob/main/logo.png" alt="PriceProbe" width="300" style="text-align:center"/></p>
 
