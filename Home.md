@@ -2,4 +2,14 @@
 
 <p><img src="https://github.com/shotnothing/TeamPower8/blob/main/logo.png" alt="PriceProbe" width="300" style="text-align:center"/></p>
 
-This is a place for us to collate knowledge on the relevant background behind topics related to our product, and also share anything we find interesting. There is also a small section on how to do stuff on PriceProbe specifically, in more detail than the README.
+This is a place for us to collate knowledge on the relevant background behind topics related to our product, and do share anything you find interesting in [Discussions](https://github.com/shotnothing/TeamPower8/discussions). Please see the sidebar for the respective wiki pages.
+
+For background Information, please refer to:
+- [Price Optimisation in Tourism](https://github.com/shotnothing/TeamPower8/wiki/Price-Optimisation-in-Tourism)
+- [Pricing Strategies](https://github.com/shotnothing/TeamPower8/wiki/Pricing-Strategies)
+- [Stakeholders](https://github.com/shotnothing/TeamPower8/wiki/Stakeholders)
+
+For PriceProbe's solution:
+- [PriceProbe and its Pricing Strategy](https://github.com/shotnothing/TeamPower8/wiki/PriceProbe-and-its-Pricing-Strategy)
+- [User Manual for PriceProbe](https://github.com/shotnothing/TeamPower8/wiki/User-Manual-for-PriceProbe)
+- [FAQ for docker compose up](https://github.com/shotnothing/TeamPower8/wiki/FAQ-for-docker-compose-up)
