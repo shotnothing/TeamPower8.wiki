@@ -21,5 +21,3 @@ Solution:
 ```sh
 sudo chown -R [user] ~/.docker
 ```
-
-## 
