@@ -4,14 +4,14 @@ Use the google account found in the _tech report_ for login. The account is the 
 ## MFLG Staff - Admin 
 Follow the following steps to add more users to PriceProbe. 
 
-Go to Google Developer Console: https://console.cloud.google.com/cloud-resource-manager
+Step 1: Go to Google Developer Console: https://console.cloud.google.com/cloud-resource-manager
 
-Log in to the google developer account. This account can be found in the tech report.
+Step 2: Log in to the google developer account. This account can be found in the tech report.
 
-Go to the navigation menu > APIs and Services > OAuth consent screen.
+Step 3: Go to the navigation menu > APIs and Services > OAuth consent screen.
 ![image](https://github.com/shotnothing/TeamPower8/assets/16388604/f9a42aee-77b3-4fc8-8e7e-02237b97f80a)
 
-Scroll down to the Test users section and add or delete authorised users. 
+Step 4: Scroll down to the Test users section and add or delete authorised users. 
 
 ![image](https://github.com/shotnothing/TeamPower8/assets/16388604/0f596ba9-e48a-4bab-96df-46e504444d4b)
 
@@ -20,6 +20,7 @@ Scroll down to the Test users section and add or delete authorised users.
 Supabase is the database used for this project. Below are the steps to set up Supabase.
 
 Step 1: [create an account](https://supabase.com/dashboard/sign-up) on Supabase
+
 Step 2: Log in to your account and go to the Dashboard page. Create a new project by clicking **New project**
 
 ![image](https://github.com/shotnothing/TeamPower8/assets/16388604/8d71ff6f-9f89-4b22-980a-12a025f06214)
