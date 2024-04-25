@@ -6,7 +6,7 @@ Discounts are one of the strategies that the tourism industry uses to encourage 
 
 Bundling is a pricing technique that involves the packaging and selling of multiple items at a reduced price.For example, hotels can provide all inclusive packages, which can include an arrangement of meals, transport or activity bundles. It is a way of persuading tourists to buy something which they were not going to buy originally.
 
-## Challenges in tourism pricing:
+## Challenges in Tourism Pricing
 
 **Demand Variability**: Tourist demand is volatile and unpredictable, which causes challenges in making perfect pricing decisions.
 
