@@ -2,7 +2,7 @@
 
 <p><img src="https://github.com/shotnothing/TeamPower8/blob/main/logo.png" alt="PriceProbe" width="300" style="text-align:center"/></p>
 
-This is a place for us to collate knowledge on the relevant background behind topics related to our product, and do share anything you find interesting in [Discussions](https://github.com/shotnothing/TeamPower8/discussions). Please see the sidebar for the respective wiki pages.
+This is a place for us to collate knowledge on the relevant background behind topics related to our product, do share anything you find interesting in [Discussions](https://github.com/shotnothing/TeamPower8/discussions). Please see the sidebar for the respective wiki pages.
 
 For background Information, please refer to:
 - [Price Optimisation in Tourism](https://github.com/shotnothing/TeamPower8/wiki/Price-Optimisation-in-Tourism)
