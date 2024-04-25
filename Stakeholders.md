@@ -1,5 +1,5 @@
 ## Mount Faber Leisure Group (MFLG) 
-MFLG is a leisure attraction operator located at Mount Faber Singapore. They have various attractions available such as Mount Faber Peak (a hilltop destination), Wings of Time (outdoor night show), and their [cable cars](https://www.facebook.com/). They recently launched a new attraction, SkyOrb Cabin, on 20th March 2024. This cabin is a spherical cabin with see-through glass floors, and it is the world’s first chrome-finished spherical cable car cabin.
+MFLG is a leisure attraction operator located at Mount Faber Singapore. They have (various attractions available)[https://www.mountfaberleisure.com/attractions/] such as Mount Faber Peak (a hilltop destination), Wings of Time (outdoor night show), and their cable cars. They recently launched a new attraction, SkyOrb Cabin, on 20th March 2024. This cabin is a spherical cabin with see-through glass floors, and it is the world’s first chrome-finished spherical cable car cabin.
 
 One of the issues MFLG faces is pricing their products. To tackle this issue, one of the factors MFLG takes into account is the prices of competitor attractions. However, finding the prices of competitor attractions is tedious as it requires regular monitoring of competitors attractions in Singapore and determining which attractions would be considered their competitors. 
 
