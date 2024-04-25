@@ -11,7 +11,7 @@ rm -rf ./DSA3101-Checkpoint
 # In windows, rm -r -Force ./DSA3101-Checkpoint
 cd ../../
 ```
-2. have you set your credentials (set up global environment variables)
+2. have you set your credentials (create .env.local and set up global environment variables)
 
 ## Issue 1: Permissions denied
 
