@@ -1,6 +1,7 @@
 There are several pricing strategies that companies especially those in tourism consider. They include competitive, dynamic pricing, bundling, segmented-based, cost-plus or value-based pricing. 
 
 <h2> Competitive Pricing </h2>
+
 [Competitive Pricing](https://www.investopedia.com/terms/c/competitive-pricing.asp) is the process of selecting strategic price points to best take advantage of a product or service based market relative to competition. Businesses have three pricing options: below, at, or above the competition. Setting prices above competitors requires business to warrant their premium with higher quality or through added value like favorable payment terms or extra features. On the other hand, below-market pricing that may lead to initial losses, aims to attract customers to other products with higher margins, known as a[ loss leader approach](https://www.investopedia.com/terms/l/lossleader.asp). Alternatively, businesses can opt for pricing parity, aligning with competitors' prices while differentiating through marketing efforts.
 
 [Dynamic Pricing ](https://www.business.com/articles/what-is-dynamic-pricing-and-how-does-it-affect-ecommerce/)is product pricing based on various external factors, including current market demand, the season, supply changes and price bounding. When it comes to the tourism industry, common examples of dynamic pricing include seasonal tickets, group discounts, and early-bird promotions.
