@@ -28,9 +28,45 @@ Step 2: Log in to your account and go to the Dashboard page. Create a new projec
 Step 3: Create tables
 * Click SQL Editor at the left sidebar.
 * Run the following query below. This query creates the scraper schema and the cleaned table. It also adds Row Level Security to ensure that only authenticated users can insert data into the table.
+```sql
+-- Creates customised schema called 'scraper' and allows connection to local computer
+create schema if not exists scraper;
+GRANT USAGE ON SCHEMA scraper TO anon, authenticated, service_role;
+GRANT ALL ON ALL TABLES IN SCHEMA scraper TO anon, authenticated, service_role;
+GRANT ALL ON ALL ROUTINES IN SCHEMA scraper TO anon, authenticated, service_role;
+GRANT ALL ON ALL SEQUENCES IN SCHEMA scraper TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA scraper GRANT ALL ON TABLES TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA scraper GRANT ALL ON ROUTINES TO anon, authenticated, service_role;
+ALTER DEFAULT PRIVILEGES FOR ROLE postgres IN SCHEMA scraper GRANT ALL ON SEQUENCES TO anon, authenticated, service_role;
 
-![image](https://github.com/shotnothing/TeamPower8/assets/16388604/8b54eff1-52c2-4162-af9d-12297a0257ca)
-![image](https://github.com/shotnothing/TeamPower8/assets/16388604/ebc70c91-84e3-4229-b6e7-824b21c71ea3)
+
+-- Creates the 'cleaned' table in the scraper schema.
+CREATE TABLE if not exists  scraper.cleaned(
+ id BIGINT,
+ title TEXT,
+ url TEXT,
+ description TEXT,
+ original_price DOUBLE PRECISION,
+ discounted_price DOUBLE PRECISION,
+ category TEXT,
+ photo_url TEXT,
+ booked_number BIGINT,
+ review_score REAL,
+ review_number BIGINT,
+ tags TEXT,
+ is_mflg BOOLEAN
+);
+
+
+-- Add Row Level security
+create policy "Enable insert for authenticated users only"
+on "scraper"."cleaned"
+to authenticated
+with check (
+ true
+);
+
+```
 
 Step 4: Enable RLS
 Go to the table editor at the left side bar. Then, go to the table we just created. Next, click the RLS disabled button at the top right, and enable RLS.
