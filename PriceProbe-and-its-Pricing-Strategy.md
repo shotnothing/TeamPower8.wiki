@@ -6,7 +6,7 @@ PriceProbe is a platform that provides data-driven pricing optimization solution
 ## Price Optimization Model
 **Price Optimization Model** leverages Similarity Heuristics to group similar products and perform Intelligent Pricing based on competitive pricing strategies.
 
-## Alert Syste,
+## Alert System
 **Alert System** provides daily monitoring of competitor prices, sending alert notifications when competitor prices have significant deviations.
 
 By consolidating competitors’ product information and identifying similar products using the state-of-the-art similarity scoring model, PriceProbe enables users to actively track the current market standing of their products amongst other similar competitor products and recommends the optimised pricing based on their predetermined market standing. This allows users to strategically reposition their products across various market segments and products.
