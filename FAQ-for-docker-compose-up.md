@@ -11,9 +11,9 @@ rm -rf ./DSA3101-Checkpoint
 # In windows, rm -r -Force ./DSA3101-Checkpoint
 cd ../../
 ```
-2. have you set your credentials (create .env.local and set up global environment variables)
+2. have you set your credentials (create .env.local and set up global environment variables)?
 
-Please read the instructions on [readme](https://github.com/shotnothing/TeamPower8) again
+Please read the instructions on [readme](https://github.com/shotnothing/TeamPower8)
 
 ## Issue 1: Permissions denied
 
