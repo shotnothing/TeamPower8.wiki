@@ -102,7 +102,7 @@ mkdir ./analytics/export
 python ./analytics/analytics.py
 ```
 ### Setup
-Go to the (README)[https://github.com/shotnothing/TeamPower8/blob/main/README.md] for more details!
+Go to the [README](https://github.com/shotnothing/TeamPower8/blob/main/README.md) for more details!
 
 
 
