@@ -1,4 +1,6 @@
-Before starting, have you ran this in your terminal? 
+Before starting, 
+
+1. have you ran this in your terminal? 
 ```sh
 cd ./analytics/
 mkdir export
@@ -9,6 +11,7 @@ rm -rf ./DSA3101-Checkpoint
 # In windows, rm -r -Force ./DSA3101-Checkpoint
 cd ../../
 ```
+2. have you set your credentials (create .env.local file and set up global environment variables)
 
 ## Issue 1: Permissions denied
 
