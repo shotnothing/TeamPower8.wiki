@@ -83,7 +83,8 @@ Under the same directory as the docker-compose.yaml file, create a .env file wit
 
 ![image](https://github.com/shotnothing/TeamPower8/assets/16388604/a4311417-63f8-41af-8f03-a5a3712bc3db)
 
-Compute Analytics
+### Compute Analytics
+
 This step will take a very long time without a GPU, so we have provided some precalculated analytics results in a separate git repo.The associated pre-scraped product data is also available in that repo as [cleaned_rows.csv](https://github.com/shotnothing/DSA3101-Checkpoint/blob/main/cleaned_rows.csv).
 To use it, do
 ```bash
