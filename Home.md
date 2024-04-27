@@ -13,6 +13,6 @@ For PriceProbe's solution:
 - [PriceProbe and its Pricing Strategy](https://github.com/shotnothing/TeamPower8/wiki/PriceProbe-and-its-Pricing-Strategy)
 - [User Manual for PriceProbe](https://github.com/shotnothing/TeamPower8/wiki/User-Manual-for-PriceProbe)
 - [Frontend Structure](https://github.com/shotnothing/TeamPower8/wiki/FrontEnd-Structure)
-- [FAQ for docker compose up](https://github.com/shotnothing/TeamPower8/wiki/FAQ-for-docker-compose-up)
+- [FAQ for Setup](https://github.com/shotnothing/TeamPower8/wiki/FAQ-for-docker-compose-up)
 
 To try out our product, please refer to the quickstart section of our [readme](https://github.com/shotnothing/TeamPower8/blob/main/README.md)
